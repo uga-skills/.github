@@ -1,6 +1,7 @@
 # uga-skills
 
-個人的な[Claude Code](https://claude.ai/code) 向けのスキル置き場です。
+個人的な[Claude Code](https://claude.ai/code) 向けのスキル置き場です。  
+唐突に後方互換を取らない更新を入れる可能性があります。
 
 ## スキル一覧
 
